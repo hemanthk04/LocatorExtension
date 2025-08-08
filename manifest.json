@@ -1,0 +1,17 @@
+{
+  "name": "Locator Finder",
+  "version": "1.0",
+  "description": "Get element locators on hover",
+  "manifest_version": 3,
+  "permissions": ["scripting", "activeTab"],
+  "action": {
+    "default_title": "Activate Locator Finder",
+    "default_icon": {
+
+      "128": "icon.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
